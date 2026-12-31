@@ -1,13 +1,17 @@
 <script setup>
 import { computed, ref } from 'vue'
 import BuscadorRecetas from './components/BuscadorRecetas.vue'
+import DetalleReceta from './components/DetalleReceta.vue'
 import FiltrosRecetas from './components/FiltrosRecetas.vue'
+import ModalBase from './components/ModalBase.vue'
 import TarjetaReceta from './components/TarjetaReceta.vue'
 import recetas from './data/recetas.json'
 
 const busqueda = ref('')
 const categoria = ref('')
 const dificultad = ref('')
+const recetaAbierta = ref(null)
+const modalAbierto = ref(false)
 
 const categorias = [...new Set(recetas.map((receta) => receta.categoria))]
 
@@ -31,6 +35,11 @@ const recetasFiltradas = computed(() =>
       (dificultad.value === '' || receta.dificultad === dificultad.value),
   ),
 )
+
+function abrirReceta(receta) {
+  recetaAbierta.value = receta
+  modalAbierto.value = true
+}
 </script>
 
 <template>
@@ -54,8 +63,18 @@ const recetasFiltradas = computed(() =>
         No hay recetas que coincidan con la búsqueda.
       </p>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <TarjetaReceta v-for="receta in recetasFiltradas" :key="receta.id" :receta="receta" />
+        <TarjetaReceta
+          v-for="receta in recetasFiltradas"
+          :key="receta.id"
+          :receta="receta"
+          @abrir="abrirReceta(receta)"
+        />
       </div>
     </main>
+
+    <ModalBase :abierto="modalAbierto" @cerrar="modalAbierto = false">
+      <template #titulo>{{ recetaAbierta.nombre }}</template>
+      <DetalleReceta :receta="recetaAbierta" />
+    </ModalBase>
   </div>
 </template>

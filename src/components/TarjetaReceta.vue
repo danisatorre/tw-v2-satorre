@@ -2,6 +2,7 @@
 defineProps({
   receta: { type: Object, required: true },
 })
+defineEmits(['abrir'])
 </script>
 
 <template>
@@ -13,6 +14,16 @@ defineProps({
       <p class="mt-1 text-sm text-stone-600">
         {{ receta.tiempo }} min · Dificultad {{ receta.dificultad.toLowerCase() }}
       </p>
+      <div class="mt-auto pt-4">
+        <button
+          type="button"
+          class="w-full cursor-pointer rounded-lg bg-emerald-800 px-4 py-2 font-medium text-white hover:bg-emerald-900"
+          :aria-label="`Ver receta: ${receta.nombre}`"
+          @click="$emit('abrir')"
+        >
+          Ver receta
+        </button>
+      </div>
     </div>
   </article>
 </template>
