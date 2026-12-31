@@ -12,6 +12,8 @@ const categoria = ref('')
 const dificultad = ref('')
 const recetaAbierta = ref(null)
 const modalAbierto = ref(false)
+const soloFavoritas = ref(false)
+const favoritas = ref([])
 
 const categorias = [...new Set(recetas.map((receta) => receta.categoria))]
 
@@ -32,13 +34,20 @@ const recetasFiltradas = computed(() =>
     (receta) =>
       coincideTexto(receta) &&
       (categoria.value === '' || receta.categoria === categoria.value) &&
-      (dificultad.value === '' || receta.dificultad === dificultad.value),
+      (dificultad.value === '' || receta.dificultad === dificultad.value) &&
+      (!soloFavoritas.value || favoritas.value.includes(receta.id)),
   ),
 )
 
 function abrirReceta(receta) {
   recetaAbierta.value = receta
   modalAbierto.value = true
+}
+
+function alternarFavorita(id) {
+  favoritas.value = favoritas.value.includes(id)
+    ? favoritas.value.filter((favorita) => favorita !== id)
+    : [...favoritas.value, id]
 }
 </script>
 
@@ -56,6 +65,7 @@ function abrirReceta(receta) {
       <FiltrosRecetas
         v-model:categoria="categoria"
         v-model:dificultad="dificultad"
+        v-model:solo-favoritas="soloFavoritas"
         :categorias="categorias"
       />
 
@@ -67,7 +77,9 @@ function abrirReceta(receta) {
           v-for="receta in recetasFiltradas"
           :key="receta.id"
           :receta="receta"
+          :favorita="favoritas.includes(receta.id)"
           @abrir="abrirReceta(receta)"
+          @favorita="alternarFavorita(receta.id)"
         />
       </div>
     </main>

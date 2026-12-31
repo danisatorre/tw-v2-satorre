@@ -1,6 +1,7 @@
 <script setup>
 const categoria = defineModel('categoria', { type: String })
 const dificultad = defineModel('dificultad', { type: String })
+const soloFavoritas = defineModel('soloFavoritas', { type: Boolean })
 
 defineProps({
   categorias: { type: Array, required: true },
@@ -46,6 +47,11 @@ function claseChip(activo) {
         <option value="">Todas</option>
         <option v-for="d in DIFICULTADES" :key="d">{{ d }}</option>
       </select>
+    </label>
+
+    <label class="flex cursor-pointer items-center gap-2 text-sm">
+      <input v-model="soloFavoritas" type="checkbox" class="size-4 accent-emerald-800" />
+      Solo favoritas
     </label>
   </div>
 </template>
