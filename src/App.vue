@@ -1,4 +1,6 @@
 <script setup>
+import TarjetaReceta from './components/TarjetaReceta.vue'
+import recetas from './data/recetas.json'
 </script>
 
 <template>
@@ -11,7 +13,9 @@
     </header>
 
     <main class="mx-auto max-w-6xl px-4 py-8">
-      <p class="text-stone-600">Aquí irán las recetas.</p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <TarjetaReceta v-for="receta in recetas" :key="receta.id" :receta="receta" />
+      </div>
     </main>
   </div>
 </template>

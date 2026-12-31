@@ -1,0 +1,274 @@
+[
+  {
+    "id": 1,
+    "nombre": "Gazpacho",
+    "imagen": "/img/gazpacho.svg",
+    "categoria": "Entrantes",
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "raciones": 4,
+    "ingredientes": [
+      {"nombre": "Tomate", "cantidad": 1000, "unidad": "g"},
+      {"nombre": "Pepino", "cantidad": 150, "unidad": "g"},
+      {"nombre": "Pimiento verde", "cantidad": 100, "unidad": "g"},
+      {"nombre": "Diente de ajo", "cantidad": 1, "unidad": ""},
+      {"nombre": "Aceite de oliva", "cantidad": 60, "unidad": "ml"},
+      {"nombre": "Vinagre", "cantidad": 30, "unidad": "ml"},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Lava y trocea las verduras.",
+      "Tritura todo con el aceite, el vinagre y la sal.",
+      "Cuela la mezcla y enfríala al menos dos horas en la nevera."
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Hummus",
+    "imagen": "/img/hummus.svg",
+    "categoria": "Entrantes",
+    "tiempo": 10,
+    "dificultad": "Fácil",
+    "raciones": 4,
+    "ingredientes": [
+      {"nombre": "Garbanzos cocidos", "cantidad": 400, "unidad": "g"},
+      {"nombre": "Tahini", "cantidad": 60, "unidad": "g"},
+      {"nombre": "Limón", "cantidad": 1, "unidad": ""},
+      {"nombre": "Diente de ajo", "cantidad": 1, "unidad": ""},
+      {"nombre": "Aceite de oliva", "cantidad": 40, "unidad": "ml"},
+      {"nombre": "Comino", "cantidad": 1, "unidad": "cucharadita"},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Escurre los garbanzos y reserva un poco de su líquido.",
+      "Tritúralos con el tahini, el zumo de limón, el ajo, el comino y la sal.",
+      "Añade líquido hasta que quede cremoso y sirve con aceite por encima."
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Ensalada griega",
+    "imagen": "/img/ensalada-griega.svg",
+    "categoria": "Entrantes",
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "raciones": 2,
+    "ingredientes": [
+      {"nombre": "Tomate", "cantidad": 300, "unidad": "g"},
+      {"nombre": "Pepino", "cantidad": 150, "unidad": "g"},
+      {"nombre": "Queso feta", "cantidad": 120, "unidad": "g"},
+      {"nombre": "Aceitunas negras", "cantidad": 50, "unidad": "g"},
+      {"nombre": "Cebolla", "cantidad": 50, "unidad": "g"},
+      {"nombre": "Aceite de oliva", "cantidad": 30, "unidad": "ml"},
+      {"nombre": "Orégano", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Corta el tomate, el pepino y la cebolla en trozos grandes.",
+      "Añade las aceitunas y el queso feta.",
+      "Aliña con el aceite y el orégano."
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Tortilla de patatas",
+    "imagen": "/img/tortilla.svg",
+    "categoria": "Principales",
+    "tiempo": 40,
+    "dificultad": "Media",
+    "raciones": 4,
+    "ingredientes": [
+      {"nombre": "Patata", "cantidad": 600, "unidad": "g"},
+      {"nombre": "Huevo", "cantidad": 6, "unidad": ""},
+      {"nombre": "Cebolla", "cantidad": 150, "unidad": "g"},
+      {"nombre": "Aceite de oliva", "cantidad": 200, "unidad": "ml"},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Corta la patata y la cebolla en láminas finas.",
+      "Fríelas a fuego suave unos 20 minutos y escúrrelas.",
+      "Mézclalas con los huevos batidos y la sal.",
+      "Cuaja la tortilla por los dos lados."
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Paella valenciana",
+    "imagen": "/img/paella.svg",
+    "categoria": "Principales",
+    "tiempo": 75,
+    "dificultad": "Difícil",
+    "raciones": 4,
+    "ingredientes": [
+      {"nombre": "Arroz", "cantidad": 400, "unidad": "g"},
+      {"nombre": "Pollo", "cantidad": 500, "unidad": "g"},
+      {"nombre": "Conejo", "cantidad": 400, "unidad": "g"},
+      {"nombre": "Judía verde plana", "cantidad": 200, "unidad": "g"},
+      {"nombre": "Garrofó", "cantidad": 100, "unidad": "g"},
+      {"nombre": "Tomate", "cantidad": 100, "unidad": "g"},
+      {"nombre": "Aceite de oliva", "cantidad": 80, "unidad": "ml"},
+      {"nombre": "Azafrán", "cantidad": null, "unidad": ""},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Dora bien el pollo y el conejo en el aceite.",
+      "Añade la judía verde y el garrofó y sofríelos.",
+      "Incorpora el tomate rallado y, cuando se seque, el agua. Cuece 30 minutos.",
+      "Añade el azafrán y el arroz bien repartido.",
+      "Cuece unos 18 minutos sin remover y deja reposar 5 minutos."
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Lentejas con verduras",
+    "imagen": "/img/lentejas.svg",
+    "categoria": "Principales",
+    "tiempo": 50,
+    "dificultad": "Media",
+    "raciones": 4,
+    "ingredientes": [
+      {"nombre": "Lentejas", "cantidad": 320, "unidad": "g"},
+      {"nombre": "Zanahoria", "cantidad": 150, "unidad": "g"},
+      {"nombre": "Patata", "cantidad": 200, "unidad": "g"},
+      {"nombre": "Cebolla", "cantidad": 100, "unidad": "g"},
+      {"nombre": "Pimiento verde", "cantidad": 80, "unidad": "g"},
+      {"nombre": "Aceite de oliva", "cantidad": 30, "unidad": "ml"},
+      {"nombre": "Pimentón dulce", "cantidad": 1, "unidad": "cucharadita"},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Sofríe la cebolla, el pimiento y la zanahoria picados.",
+      "Añade el pimentón, las lentejas y la patata troceada.",
+      "Cubre con agua y cuece unos 35 minutos a fuego suave."
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Pollo al limón",
+    "imagen": "/img/pollo-limon.svg",
+    "categoria": "Principales",
+    "tiempo": 35,
+    "dificultad": "Media",
+    "raciones": 2,
+    "ingredientes": [
+      {"nombre": "Pechuga de pollo", "cantidad": 350, "unidad": "g"},
+      {"nombre": "Limón", "cantidad": 2, "unidad": ""},
+      {"nombre": "Miel", "cantidad": 20, "unidad": "g"},
+      {"nombre": "Diente de ajo", "cantidad": 2, "unidad": ""},
+      {"nombre": "Aceite de oliva", "cantidad": 30, "unidad": "ml"},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Corta el pollo en tiras y dóralo hasta que esté hecho por dentro.",
+      "Añade el ajo picado y cocina un minuto más.",
+      "Agrega el zumo de limón y la miel y deja reducir la salsa."
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Arroz con leche",
+    "imagen": "/img/arroz-leche.svg",
+    "categoria": "Postres",
+    "tiempo": 60,
+    "dificultad": "Media",
+    "raciones": 6,
+    "ingredientes": [
+      {"nombre": "Leche", "cantidad": 1500, "unidad": "ml"},
+      {"nombre": "Arroz", "cantidad": 150, "unidad": "g"},
+      {"nombre": "Azúcar", "cantidad": 120, "unidad": "g"},
+      {"nombre": "Limón", "cantidad": 1, "unidad": ""},
+      {"nombre": "Canela en rama", "cantidad": 1, "unidad": ""}
+    ],
+    "pasos": [
+      "Calienta la leche con la canela y la piel del limón.",
+      "Añade el arroz y cuece a fuego suave unos 45 minutos, removiendo a menudo.",
+      "Incorpora el azúcar, cuece 5 minutos más y deja enfriar."
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Crema catalana",
+    "imagen": "/img/crema-catalana.svg",
+    "categoria": "Postres",
+    "tiempo": 30,
+    "dificultad": "Difícil",
+    "raciones": 4,
+    "ingredientes": [
+      {"nombre": "Leche", "cantidad": 500, "unidad": "ml"},
+      {"nombre": "Yema de huevo", "cantidad": 4, "unidad": ""},
+      {"nombre": "Azúcar", "cantidad": 140, "unidad": "g"},
+      {"nombre": "Maicena", "cantidad": 25, "unidad": "g"},
+      {"nombre": "Limón", "cantidad": 1, "unidad": ""},
+      {"nombre": "Canela en rama", "cantidad": 1, "unidad": ""}
+    ],
+    "pasos": [
+      "Infusiona la leche con la canela y la piel del limón.",
+      "Mezcla las yemas con 100 g de azúcar y la maicena, y añade la leche colada.",
+      "Remueve a fuego suave hasta que espese, sin que hierva.",
+      "Enfría y quema el resto del azúcar por encima justo antes de servir."
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Bizcocho de yogur",
+    "imagen": "/img/bizcocho.svg",
+    "categoria": "Postres",
+    "tiempo": 50,
+    "dificultad": "Fácil",
+    "raciones": 8,
+    "ingredientes": [
+      {"nombre": "Yogur natural", "cantidad": 125, "unidad": "g"},
+      {"nombre": "Huevo", "cantidad": 3, "unidad": ""},
+      {"nombre": "Azúcar", "cantidad": 200, "unidad": "g"},
+      {"nombre": "Harina", "cantidad": 250, "unidad": "g"},
+      {"nombre": "Aceite de girasol", "cantidad": 100, "unidad": "ml"},
+      {"nombre": "Levadura química", "cantidad": 16, "unidad": "g"}
+    ],
+    "pasos": [
+      "Precalienta el horno a 180 °C.",
+      "Bate los huevos con el azúcar y añade el yogur y el aceite.",
+      "Incorpora la harina y la levadura tamizadas.",
+      "Hornea unos 35 minutos y deja enfriar."
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Tostada con tomate",
+    "imagen": "/img/tostada.svg",
+    "categoria": "Desayunos",
+    "tiempo": 5,
+    "dificultad": "Fácil",
+    "raciones": 1,
+    "ingredientes": [
+      {"nombre": "Pan", "cantidad": 80, "unidad": "g"},
+      {"nombre": "Tomate", "cantidad": 100, "unidad": "g"},
+      {"nombre": "Aceite de oliva", "cantidad": 10, "unidad": "ml"},
+      {"nombre": "Sal", "cantidad": null, "unidad": ""}
+    ],
+    "pasos": [
+      "Tuesta el pan.",
+      "Ralla el tomate y repártelo por encima.",
+      "Termina con el aceite y la sal."
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Tortitas de avena",
+    "imagen": "/img/tortitas.svg",
+    "categoria": "Desayunos",
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "raciones": 2,
+    "ingredientes": [
+      {"nombre": "Avena molida", "cantidad": 100, "unidad": "g"},
+      {"nombre": "Huevo", "cantidad": 2, "unidad": ""},
+      {"nombre": "Plátano", "cantidad": 1, "unidad": ""},
+      {"nombre": "Leche", "cantidad": 80, "unidad": "ml"},
+      {"nombre": "Miel", "cantidad": 20, "unidad": "g"}
+    ],
+    "pasos": [
+      "Tritura la avena, los huevos, el plátano y la leche.",
+      "Cocina la masa por porciones en una sartén, un par de minutos por lado.",
+      "Sirve con la miel por encima."
+    ]
+  }
+]
