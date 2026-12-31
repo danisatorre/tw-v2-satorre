@@ -1,6 +1,24 @@
 <script setup>
+import { computed, ref } from 'vue'
+import BuscadorRecetas from './components/BuscadorRecetas.vue'
 import TarjetaReceta from './components/TarjetaReceta.vue'
 import recetas from './data/recetas.json'
+
+const busqueda = ref('')
+
+function normalizar(texto) {
+  return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+}
+
+function coincideTexto(receta) {
+  const texto = normalizar(busqueda.value.trim())
+  return (
+    normalizar(receta.nombre).includes(texto) ||
+    receta.ingredientes.some((ingrediente) => normalizar(ingrediente.nombre).includes(texto))
+  )
+}
+
+const recetasFiltradas = computed(() => recetas.filter(coincideTexto))
 </script>
 
 <template>
@@ -13,8 +31,13 @@ import recetas from './data/recetas.json'
     </header>
 
     <main class="mx-auto max-w-6xl px-4 py-8">
+      <BuscadorRecetas v-model="busqueda" />
+
+      <p v-if="recetasFiltradas.length === 0" class="py-16 text-center text-stone-600">
+        No hay recetas que coincidan con la búsqueda.
+      </p>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <TarjetaReceta v-for="receta in recetas" :key="receta.id" :receta="receta" />
+        <TarjetaReceta v-for="receta in recetasFiltradas" :key="receta.id" :receta="receta" />
       </div>
     </main>
   </div>
