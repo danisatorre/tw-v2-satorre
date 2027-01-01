@@ -1,11 +1,12 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import BuscadorRecetas from './components/BuscadorRecetas.vue'
 import DetalleReceta from './components/DetalleReceta.vue'
 import FiltrosRecetas from './components/FiltrosRecetas.vue'
 import ModalBase from './components/ModalBase.vue'
 import TarjetaReceta from './components/TarjetaReceta.vue'
 import recetas from './data/recetas.json'
+import { cargarFavoritas, guardarFavoritas } from './utils/almacen.js'
 
 const busqueda = ref('')
 const categoria = ref('')
@@ -13,7 +14,7 @@ const dificultad = ref('')
 const recetaAbierta = ref(null)
 const modalAbierto = ref(false)
 const soloFavoritas = ref(false)
-const favoritas = ref([])
+const favoritas = ref(cargarFavoritas())
 
 const categorias = [...new Set(recetas.map((receta) => receta.categoria))]
 
@@ -49,6 +50,8 @@ function alternarFavorita(id) {
     ? favoritas.value.filter((favorita) => favorita !== id)
     : [...favoritas.value, id]
 }
+
+watch(favoritas, guardarFavoritas)
 </script>
 
 <template>
