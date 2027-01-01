@@ -7,7 +7,9 @@ defineEmits(['abrir', 'favorita'])
 </script>
 
 <template>
-  <article class="relative flex flex-col overflow-hidden rounded-xl bg-white shadow">
+  <article
+    class="relative flex flex-col overflow-hidden rounded-xl bg-white shadow transition duration-200 hover:-translate-y-1 hover:shadow-lg motion-reduce:transform-none"
+  >
     <img :src="receta.imagen" :alt="receta.nombre" class="aspect-[3/2] w-full object-cover" />
     <button
       type="button"
