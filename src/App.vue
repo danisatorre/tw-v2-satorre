@@ -3,6 +3,7 @@ import { computed, ref, watch } from 'vue'
 import BuscadorRecetas from './components/BuscadorRecetas.vue'
 import DetalleReceta from './components/DetalleReceta.vue'
 import FiltrosRecetas from './components/FiltrosRecetas.vue'
+import ListaCompra from './components/ListaCompra.vue'
 import ModalBase from './components/ModalBase.vue'
 import TarjetaReceta from './components/TarjetaReceta.vue'
 import recetas from './data/recetas.json'
@@ -15,6 +16,7 @@ const recetaAbierta = ref(null)
 const modalAbierto = ref(false)
 const soloFavoritas = ref(false)
 const favoritas = ref(cargarFavoritas())
+const verCompra = ref(false)
 
 const categorias = [...new Set(recetas.map((receta) => receta.categoria))]
 
@@ -52,14 +54,26 @@ function alternarFavorita(id) {
 }
 
 watch(favoritas, guardarFavoritas)
+
+const recetasFavoritas = computed(() => recetas.filter((r) => favoritas.value.includes(r.id)))
 </script>
 
 <template>
   <div class="min-h-screen bg-stone-50 text-stone-900">
     <header class="bg-emerald-800 text-white">
-      <div class="mx-auto max-w-6xl px-4 py-8">
-        <h1 class="text-3xl font-bold">Recetario</h1>
-        <p class="mt-1 text-emerald-100">Recetas de casa para cada día.</p>
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-8">
+        <div>
+          <h1 class="text-3xl font-bold">Recetario</h1>
+          <p class="mt-1 text-emerald-100">Recetas de casa para cada día.</p>
+        </div>
+        <button
+          type="button"
+          class="cursor-pointer rounded-lg bg-white px-4 py-2 font-medium text-emerald-900 disabled:cursor-not-allowed disabled:opacity-60"
+          :disabled="favoritas.length === 0"
+          @click="verCompra = true"
+        >
+          Lista de la compra
+        </button>
       </div>
     </header>
 
@@ -90,6 +104,11 @@ watch(favoritas, guardarFavoritas)
     <ModalBase :abierto="modalAbierto" @cerrar="modalAbierto = false">
       <template #titulo>{{ recetaAbierta.nombre }}</template>
       <DetalleReceta :receta="recetaAbierta" />
+    </ModalBase>
+
+    <ModalBase :abierto="verCompra" @cerrar="verCompra = false">
+      <template #titulo>Lista de la compra</template>
+      <ListaCompra :recetas="recetasFavoritas" />
     </ModalBase>
   </div>
 </template>
